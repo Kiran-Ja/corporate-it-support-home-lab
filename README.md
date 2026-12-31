@@ -12,6 +12,7 @@ A six-week practical home lab simulating the IT environment of a small internati
 ## Repository Structure
 
 ```text
+
 corporate-it-support-home-lab/
 │
 ├── README.md
@@ -19,13 +20,13 @@ corporate-it-support-home-lab/
 ├── week-01-windows-networking/
 │   ├── setup.md
 │   ├── windows-administration.md
-│   ├── networking-fundamentals.md      # Includes corporate & cloud/AWS parallels
+│   ├── networking-fundamentals.md
 │   └── troubleshooting-scenarios.md
 │
 ├── week-02-active-directory-entra-id/
 │   ├── users-and-groups.md
 │   ├── permissions.md
-│   └── access-management.md            # MFA, Conditional Access, onboarding/offboarding
+│   └── access-management.md
 │
 ├── week-03-microsoft-365/
 │   ├── teams.md
@@ -33,21 +34,23 @@ corporate-it-support-home-lab/
 │   └── sharepoint.md
 │
 ├── week-04-ticketing-incident-management/
-│   ├── support-tickets.md              # 5–10 end-to-end mock ticket lifecycles
+│   ├── support-tickets.md
 │   ├── incident-management.md
 │   └── sla-escalation.md
 │
 ├── week-05-intune-powershell/
 │   ├── device-management.md
 │   ├── security-policies.md
-│   └── scripts/                        # Automation & diagnostic PowerShell scripts
+│   └── scripts/
 │
 ├── week-06-portfolio-review/
 │   ├── final-review.md
-│   └── interview-scenarios.md          # Technical Q&A and scenario prep
+│   └── interview-scenarios.md
 │
 ├── documentation/
-│   ├── it-glossary.md                  # Key terminology and acronyms
-│   └── troubleshooting-guides.md       # Plain-English end-user walkthroughs
+│   ├── it-glossary.md
+│   ├── bilingual-it-glossary.md
+│   └── troubleshooting-guides.md
 │
 └── screenshots/
+
